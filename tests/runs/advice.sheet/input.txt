@@ -1,0 +1,7 @@
+date, thing, cost
+1/15/2026, Adobe subscription, $59.99
+2/3/2026, new laptop, "$1,499.00"
+2/3/2026, new laptop, "$1,499.00"
+3/22/2026, coffee with client, $18.40
+5/10/2026, Figma, $15.00
+7/1/2026, desk chair, $310.00

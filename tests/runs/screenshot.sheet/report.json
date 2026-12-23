@@ -1,0 +1,166 @@
+{
+ "format": "pipe/markdown",
+ "headers": [
+  "Date",
+  "What",
+  "Who paid",
+  "Cost"
+ ],
+ "types": {
+  "Date": "date",
+  "What": "text",
+  "Who paid": "text",
+  "Cost": "money"
+ },
+ "title_lines": [
+  "Spring Break 2026 - who paid what"
+ ],
+ "rows": [
+  {
+   "_row": 2,
+   "Date": "2026-03-14",
+   "What": "Airbnb (3 nights)",
+   "Who paid": "Jess",
+   "Cost": 642.0
+  },
+  {
+   "_row": 3,
+   "Date": "2026-03-14",
+   "What": "Gas",
+   "Who paid": "Omar",
+   "Cost": 58.2
+  },
+  {
+   "_row": 4,
+   "Date": "2026-03-15",
+   "What": "Groceries",
+   "Who paid": "Kai",
+   "Cost": null
+  },
+  {
+   "_row": 5,
+   "Date": "2026-03-15",
+   "What": "Surf lesson x4",
+   "Who paid": "Jess",
+   "Cost": 240.0
+  },
+  {
+   "_row": 6,
+   "Date": "2026-03-16",
+   "What": "Dinner",
+   "Who paid": "Omar",
+   "Cost": 112.3
+  },
+  {
+   "_row": 7,
+   "Date": "2026-03-16",
+   "What": "Dinner",
+   "Who paid": "Omar",
+   "Cost": 112.3
+  },
+  {
+   "_row": 8,
+   "Date": "2026-03-17",
+   "What": "Gas",
+   "Who paid": "Kai",
+   "Cost": 61.75
+  }
+ ],
+ "row_count": 7,
+ "totals": {
+  "Cost": 1226.55
+ },
+ "stated_totals": [
+  {
+   "row": 9,
+   "label": "TOTAL",
+   "column": "Cost",
+   "stated": 1201.7,
+   "computed": 1226.55,
+   "matches": false
+  }
+ ],
+ "grouped": {
+  "by": "Who paid",
+  "column": "Cost",
+  "totals": {
+   "Jess": 882.0,
+   "Omar": 282.8,
+   "Kai": 61.75
+  }
+ },
+ "look_at": [
+  {
+   "kind": "total doesn't add up",
+   "rows": [
+    9
+   ],
+   "column": "Cost",
+   "detail": "says 1,201.70, the rows add up to 1,226.55 (off by -24.85)"
+  },
+  {
+   "kind": "exact duplicate",
+   "rows": [
+    6,
+    7
+   ],
+   "detail": "every cell is the same"
+  },
+  {
+   "kind": "missing value",
+   "rows": [
+    4
+   ],
+   "column": "Cost",
+   "detail": "blank cell"
+  }
+ ],
+ "changes": [
+  {
+   "what": "Set aside 1 title line(s) above the header",
+   "rows": [],
+   "count": 1
+  },
+  {
+   "what": "Wrote dates in 'Date' as YYYY-MM-DD",
+   "rows": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "count": 7
+  },
+  {
+   "what": "Turned money/number text into plain numbers in 'Cost'",
+   "rows": [
+    2,
+    5,
+    6,
+    7,
+    8
+   ],
+   "count": 5
+  },
+  {
+   "what": "Made capitals match in 'Who paid' (Omar, omar -> Omar)",
+   "rows": [
+    6
+   ],
+   "count": 1
+  },
+  {
+   "what": "Set aside the 'TOTAL' row and checked it against the real sum",
+   "rows": [
+    9
+   ],
+   "count": 1
+  }
+ ],
+ "unsure": [
+  "Row 4, Cost: unreadable ('[?]'), left blank"
+ ]
+}

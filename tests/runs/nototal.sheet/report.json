@@ -1,0 +1,60 @@
+{
+ "format": "pipe/markdown",
+ "headers": [
+  "item",
+  "price"
+ ],
+ "types": {
+  "item": "text",
+  "price": "money"
+ },
+ "title_lines": [],
+ "rows": [
+  {
+   "_row": 2,
+   "item": "textbook (used)",
+   "price": 48.0
+  },
+  {
+   "_row": 3,
+   "item": "lab goggles",
+   "price": 12.99
+  },
+  {
+   "_row": 4,
+   "item": "graphing calculator",
+   "price": 89.5
+  },
+  {
+   "_row": 5,
+   "item": "notebooks x3",
+   "price": 8.97
+  },
+  {
+   "_row": 6,
+   "item": "backpack",
+   "price": 34.0
+  }
+ ],
+ "row_count": 5,
+ "totals": {
+  "price": 193.46
+ },
+ "stated_totals": [],
+ "grouped": null,
+ "look_at": [],
+ "changes": [
+  {
+   "what": "Turned money/number text into plain numbers in 'price'",
+   "rows": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "count": 5
+  }
+ ],
+ "unsure": []
+}

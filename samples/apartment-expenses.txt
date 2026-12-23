@@ -1,0 +1,17 @@
+APARTMENT 4B SHARED EXPENSES - MARCH (copied from my notes app)
+
+Date        Item                      Paid by     Category     Amount
+3/1         Rent share top-up         Maya        Housing      $150.00
+3/2         Trader Joe's              Theo        Groceries    $64.20
+3/4         Internet bill             Priya       Utilities    $59.99
+3/6         Costco run                Maya        Groceries    $132.48
+3/9         Trader Joe's              Theo        Grocries     $41.85
+3/9         Trader Joe's              Theo        Groceries    $41.85
+3/12        Dish soap + sponges       Priya       Household    $12.37
+3/15        Electric bill             Maya        utilities    $88.40
+3/18        Pizza night               Theo        Food         $46.00
+3/21        Trader Joes               Theo        Groceries    $38.10
+3/24        Toilet paper              Priya       Household    $1,899.00
+3/27        Water bill                Maya        Utilities    $31.25
+3/30        Costco run                Priya       Groceries    $[?]
+TOTAL                                                          $2,554.49

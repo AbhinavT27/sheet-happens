@@ -1,0 +1,19 @@
+Robotics Club - Treasury Export
+Generated 2026-11-30 from the shared sheet
+,,,,
+Date,Description,Member,Type,Amount,Memo
+09/04/2026,Fall dues,Ava,Dues,$25.00,
+09/04/2026,Fall dues,Ben,Dues,$25.00,
+09/05/2026,Fall dues,Chloe,dues,$25.00,
+Sep 12 2026,Arduino kits (x6),Ben,Supplies,(186.40),paid with card 4111 1111 1111 1234
+2026-09-20,Pizza for build night,Ava,Food,(62.15),
+09/22/2026,Fall dues,Dev,Dues,$25.00,
+Date,Description,Member,Type,Amount,Memo
+10/03/2026,Bake sale,Chloe,Fundraising,$212.50,cash count
+10/03/2026,Bake sale,Chloe,Fundraising,$212.50,cash count
+10/10/2026,Competition entry fee,Dev,Fees,(150.00),
+10/18/2026,Fall dues,Ellie,Dues,25,
+10/25/2026,Motors + wheels,Ben,Suplies,(94.80),
+11/02/2026,Sponsorship - local hardware store,Ava,Fundraising,$300.00,
+11/15/2026,Pizza for build night,Ava,Food,(58.90),
+Subtotal,,,,$212.25,

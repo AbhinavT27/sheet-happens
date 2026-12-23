@@ -1,0 +1,10 @@
+Spring Break 2026 - who paid what
+Date | What | Who paid | Cost
+Mar 14 | Airbnb (3 nights) | Jess | $642.00
+Mar 14 | Gas | Omar | 58.20
+Mar 15 | Groceries | Kai | [?]
+Mar 15 | Surf lesson x4 | Jess | $240
+Mar 16 | Dinner | omar | $112.30
+Mar 16 | Dinner | Omar | $112.30
+Mar 17 | Gas | Kai | $61.75
+ | TOTAL |  | $1,201.70

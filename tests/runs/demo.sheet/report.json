@@ -1,0 +1,260 @@
+{
+ "format": "spaces",
+ "headers": [
+  "Date",
+  "Item",
+  "Paid by",
+  "Category",
+  "Amount"
+ ],
+ "types": {
+  "Date": "date",
+  "Item": "text",
+  "Paid by": "text",
+  "Category": "text",
+  "Amount": "money"
+ },
+ "title_lines": [
+  "APARTMENT 4B SHARED EXPENSES - MARCH (copied from my notes app)"
+ ],
+ "rows": [
+  {
+   "_row": 2,
+   "Date": "2026-03-01",
+   "Item": "Rent share top-up",
+   "Paid by": "Maya",
+   "Category": "Housing",
+   "Amount": 150.0
+  },
+  {
+   "_row": 3,
+   "Date": "2026-03-02",
+   "Item": "Trader Joe's",
+   "Paid by": "Theo",
+   "Category": "Groceries",
+   "Amount": 64.2
+  },
+  {
+   "_row": 4,
+   "Date": "2026-03-04",
+   "Item": "Internet bill",
+   "Paid by": "Priya",
+   "Category": "Utilities",
+   "Amount": 59.99
+  },
+  {
+   "_row": 5,
+   "Date": "2026-03-06",
+   "Item": "Costco run",
+   "Paid by": "Maya",
+   "Category": "Groceries",
+   "Amount": 132.48
+  },
+  {
+   "_row": 6,
+   "Date": "2026-03-09",
+   "Item": "Trader Joe's",
+   "Paid by": "Theo",
+   "Category": "Grocries",
+   "Amount": 41.85
+  },
+  {
+   "_row": 7,
+   "Date": "2026-03-09",
+   "Item": "Trader Joe's",
+   "Paid by": "Theo",
+   "Category": "Groceries",
+   "Amount": 41.85
+  },
+  {
+   "_row": 8,
+   "Date": "2026-03-12",
+   "Item": "Dish soap + sponges",
+   "Paid by": "Priya",
+   "Category": "Household",
+   "Amount": 12.37
+  },
+  {
+   "_row": 9,
+   "Date": "2026-03-15",
+   "Item": "Electric bill",
+   "Paid by": "Maya",
+   "Category": "Utilities",
+   "Amount": 88.4
+  },
+  {
+   "_row": 10,
+   "Date": "2026-03-18",
+   "Item": "Pizza night",
+   "Paid by": "Theo",
+   "Category": "Food",
+   "Amount": 46.0
+  },
+  {
+   "_row": 11,
+   "Date": "2026-03-21",
+   "Item": "Trader Joes",
+   "Paid by": "Theo",
+   "Category": "Groceries",
+   "Amount": 38.1
+  },
+  {
+   "_row": 12,
+   "Date": "2026-03-24",
+   "Item": "Toilet paper",
+   "Paid by": "Priya",
+   "Category": "Household",
+   "Amount": 1899.0
+  },
+  {
+   "_row": 13,
+   "Date": "2026-03-27",
+   "Item": "Water bill",
+   "Paid by": "Maya",
+   "Category": "Utilities",
+   "Amount": 31.25
+  },
+  {
+   "_row": 14,
+   "Date": "2026-03-30",
+   "Item": "Costco run",
+   "Paid by": "Priya",
+   "Category": "Groceries",
+   "Amount": null
+  }
+ ],
+ "row_count": 13,
+ "totals": {
+  "Amount": 2605.49
+ },
+ "stated_totals": [
+  {
+   "row": 15,
+   "label": "TOTAL",
+   "column": "Amount",
+   "stated": 2554.49,
+   "computed": 2605.49,
+   "matches": false
+  }
+ ],
+ "grouped": {
+  "by": "Paid by",
+  "column": "Amount",
+  "totals": {
+   "Priya": 1971.36,
+   "Maya": 402.13,
+   "Theo": 232.0
+  }
+ },
+ "look_at": [
+  {
+   "kind": "total doesn't add up",
+   "rows": [
+    15
+   ],
+   "column": "Amount",
+   "detail": "says 2,554.49, the rows add up to 2,605.49 (off by -51.00)"
+  },
+  {
+   "kind": "likely duplicate",
+   "rows": [
+    6,
+    7
+   ],
+   "detail": "same Amount (41.85), same date, similar description"
+  },
+  {
+   "kind": "possible typo",
+   "rows": [
+    6
+   ],
+   "column": "Category",
+   "detail": "'Grocries' looks like 'Groceries'"
+  },
+  {
+   "kind": "possible typo",
+   "rows": [
+    11
+   ],
+   "column": "Item",
+   "detail": "'Trader Joes' looks like 'Trader Joe's'"
+  },
+  {
+   "kind": "unusual value",
+   "rows": [
+    12
+   ],
+   "column": "Amount",
+   "detail": "1,899.00 is far from the typical 53.00"
+  },
+  {
+   "kind": "missing value",
+   "rows": [
+    14
+   ],
+   "column": "Amount",
+   "detail": "blank cell"
+  }
+ ],
+ "changes": [
+  {
+   "what": "Set aside 1 title line(s) above the header",
+   "rows": [],
+   "count": 1
+  },
+  {
+   "what": "Wrote dates in 'Date' as YYYY-MM-DD",
+   "rows": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "count": 13
+  },
+  {
+   "what": "Turned money/number text into plain numbers in 'Amount'",
+   "rows": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "count": 12
+  },
+  {
+   "what": "Made capitals match in 'Category' (Utilities, utilities -> Utilities)",
+   "rows": [
+    9
+   ],
+   "count": 1
+  },
+  {
+   "what": "Set aside the 'TOTAL' row and checked it against the real sum",
+   "rows": [
+    15
+   ],
+   "count": 1
+  }
+ ],
+ "unsure": [
+  "Row 14, Amount: unreadable ('[?]'), left blank"
+ ]
+}

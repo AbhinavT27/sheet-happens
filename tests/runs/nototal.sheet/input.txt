@@ -1,0 +1,6 @@
+| item | price |
+| textbook (used) | $48.00 |
+| lab goggles | $12.99 |
+| graphing calculator | $89.50 |
+| notebooks x3 | $8.97 |
+| backpack | $34.00 |

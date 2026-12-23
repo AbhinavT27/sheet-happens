@@ -1,0 +1,14 @@
+row,Date,Description,Member,Type,Amount,Memo
+2,2026-09-04,Fall dues,Ava,Dues,25.00,
+3,2026-09-04,Fall dues,Ben,Dues,25.00,
+4,2026-09-05,Fall dues,Chloe,Dues,25.00,
+5,2026-09-12,Arduino kits (x6),Ben,Supplies,-186.40,paid with card •••• 1234
+6,2026-09-20,Pizza for build night,Ava,Food,-62.15,
+7,2026-09-22,Fall dues,Dev,Dues,25.00,
+9,2026-10-03,Bake sale,Chloe,Fundraising,212.50,cash count
+10,2026-10-03,Bake sale,Chloe,Fundraising,212.50,cash count
+11,2026-10-10,Competition entry fee,Dev,Fees,-150.00,
+12,2026-10-18,Fall dues,Ellie,Dues,25.00,
+13,2026-10-25,Motors + wheels,Ben,Suplies,-94.80,
+14,2026-11-02,Sponsorship - local hardware store,Ava,Fundraising,300.00,
+15,2026-11-15,Pizza for build night,Ava,Food,-58.90,

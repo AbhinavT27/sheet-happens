@@ -1,0 +1,95 @@
+{
+ "format": "csv",
+ "headers": [
+  "date",
+  "thing",
+  "cost"
+ ],
+ "types": {
+  "date": "date",
+  "thing": "text",
+  "cost": "money"
+ },
+ "title_lines": [],
+ "rows": [
+  {
+   "_row": 2,
+   "date": "2026-01-15",
+   "thing": "Adobe subscription",
+   "cost": 59.99
+  },
+  {
+   "_row": 3,
+   "date": "2026-02-03",
+   "thing": "new laptop",
+   "cost": 1499.0
+  },
+  {
+   "_row": 4,
+   "date": "2026-02-03",
+   "thing": "new laptop",
+   "cost": 1499.0
+  },
+  {
+   "_row": 5,
+   "date": "2026-03-22",
+   "thing": "coffee with client",
+   "cost": 18.4
+  },
+  {
+   "_row": 6,
+   "date": "2026-05-10",
+   "thing": "Figma",
+   "cost": 15.0
+  },
+  {
+   "_row": 7,
+   "date": "2026-07-01",
+   "thing": "desk chair",
+   "cost": 310.0
+  }
+ ],
+ "row_count": 6,
+ "totals": {
+  "cost": 3401.39
+ },
+ "stated_totals": [],
+ "grouped": null,
+ "look_at": [
+  {
+   "kind": "exact duplicate",
+   "rows": [
+    3,
+    4
+   ],
+   "detail": "every cell is the same"
+  }
+ ],
+ "changes": [
+  {
+   "what": "Wrote dates in 'date' as YYYY-MM-DD",
+   "rows": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "count": 6
+  },
+  {
+   "what": "Turned money/number text into plain numbers in 'cost'",
+   "rows": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "count": 6
+  }
+ ],
+ "unsure": []
+}
